@@ -1,4 +1,4 @@
-# Manual de consulta de tesis · Educación Primaria
+# Manual de consulta de tesis · Educación
 
 Sitio de consulta por temas: una página por tema, índice enlazado, botones de tema anterior y siguiente, buscador, ruta según la modalidad y calculadoras de validación.
 
